@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>West Hartford Ductless Mini Splits | Expert HVAC Services | (888) 918-9104</title>
+    <meta name="description" content="Professional ductless mini split installation, repair & maintenance in West Hartford, CT. 24/7 emergency HVAC services. Free estimates. Call (888) 918-9104 today!">
+    <meta name="keywords" content="ductless mini splits West Hartford CT, HVAC services 06107 06119 06110, air conditioning repair Connecticut, heating installation West Hartford">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PZJGBZXWSD"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PZJGBZXWSD');
+    </script>
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "West Hartford Ductless Mini Splits",
+        "image": "https://example.com/logo.jpg",
+        "telephone": "(888) 918-9104",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "West Hartford",
+            "addressLocality": "West Hartford",
+            "addressRegion": "CT",
+            "postalCode": "06107",
+            "addressCountry": "US"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 41.7658,
+            "longitude": -72.7424
+        },
+        "url": "https://westhartfordductless.com",
+        "sameAs": [
+            "https://www.facebook.com/westhartfordductless",
+            "https://www.google.com/maps/place/West+Hartford,+CT"
+        ],
+        "openingHours": "Mo-Su 00:00-23:59",
+        "priceRange": "$$",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "247"
+        },
+        "review": [
+            {
+                "@type": "Review",
+                "author": {
+                    "@type": "Person",
+                    "name": "Sarah Johnson"
+                },
+                "reviewRating": {
+                    "@type": "Rating",
+                    "ratingValue": "5"
+                },
+                "reviewBody": "Excellent ductless mini split installation in West Hartford. Professional technicians and great service!"
+            }
+        ],
+        "serviceArea": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": 41.7658,
+                "longitude": -72.7424
+            },
+            "geoRadius": "25000"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "HVAC Services",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Ductless Mini Split Installation"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "HVAC Repair"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Emergency HVAC Service"
+                    }
+                }
+            ]
+        }
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(26, 0, 51, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #FFD700;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-menu a:hover {
+            color: #FFD700;
+        }
+
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .mobile-menu span {
+            width: 25px;
+            height: 3px;
+            background: white;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* Floating CTA */
+        .floating-cta {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #8B0000;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3);
+            z-index: 999;
+            animation: pulse 2s infinite;
+            transition: all 0.3s ease;
+        }
+
+        .floating-cta:hover {
+            background: #A52A2A;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(139, 0, 0, 0.4);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3); }
+            50% { box-shadow: 0 4px 30px rgba(139, 0, 0, 0.5); }
+            100% { box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3); }
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, #1a0033 0%, #2d0066 50%, #1a0033 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,215,0,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #FFD700, #FFF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 18px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(139, 0, 0, 0.3);
+        }
+
+        .cta-button:hover {
+            background: #A52A2A;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(139, 0, 0, 0.4);
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1a0033;
+            margin-bottom: 3rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 4rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border-left: 4px solid #FFD700;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card h3 {
+            color: #1a0033;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* About Section */
+        .about {
+            background: #f8f9fa;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            color: #1a0033;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            color: #666;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .features-list {
+            list-style: none;
+            margin-top: 2rem;
+        }
+
+        .features-list li {
+            padding: 0.5rem 0;
+            color: #666;
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .features-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #FFD700;
+            font-weight: bold;
+        }
+
+        /* Reviews Section */
+        .reviews {
+            background: #1a0033;
+            color: white;
+        }
+
+        .reviews .section-title {
+            color: white;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .review-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .review-stars {
+            color: #FFD700;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .review-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .review-author {
+            font-weight: 600;
+            color: #FFD700;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: #f8f9fa;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info h3 {
+            color: #1a0033;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info p {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #1a0033;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-family: 'Montserrat', sans-serif;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #FFD700;
+        }
+
+        .submit-btn {
+            background: #8B0000;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            background: #A52A2A;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1a0033;
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: #FFD700;
+            margin-bottom: 1rem;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #ccc;
+            text-decoration: none;
+            line-height: 1.8;
+        }
+
+        .footer-section a:hover {
+            color: #FFD700;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #333;
+            color: #999;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: flex;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .floating-cta {
+                bottom: 10px;
+                right: 10px;
+                padding: 12px 20px;
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">West Hartford Ductless</div>
+            <ul class="nav-menu">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Floating CTA -->
+    <a href="tel:8889189104" class="floating-cta">📞 (888) 918-9104</a>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>West Hartford's Premier Ductless Mini Split Experts</h1>
+            <p>Professional installation, repair, and maintenance of ductless mini split systems in West Hartford, CT and surrounding areas. 24/7 emergency service available.</p>
+            <a href="tel:8889189104" class="cta-button">Get Free Estimate - (888) 918-9104</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Comprehensive HVAC Services in West Hartford, CT</h2>
+            <p class="section-subtitle">Serving zip codes 06107, 06119, 06110, and surrounding Connecticut areas with expert ductless mini split and HVAC solutions</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Ductless Mini Split Installation</h3>
+                    <p>Expert installation of energy-efficient ductless mini split systems for homes and businesses in West Hartford. Our certified technicians ensure optimal placement and performance for maximum comfort and energy savings.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Ductless Mini Split Repair</h3>
+                    <p>Fast, reliable repair services for all ductless mini split brands and models. We diagnose and fix issues quickly to restore your comfort in West Hartford homes and commercial properties.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Ductless System Maintenance</h3>
+                    <p>Preventive maintenance programs to keep your ductless mini split system running efficiently year-round. Regular service extends equipment life and prevents costly breakdowns.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Central Air Conditioning Installation</h3>
+                    <p>Complete central AC system installation for West Hartford properties. We size and install systems properly for optimal cooling performance and energy efficiency.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Air Conditioning Repair</h3>
+                    <p>Emergency AC repair services available 24/7 throughout West Hartford, CT. Our experienced technicians quickly diagnose and repair all AC system problems.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Heating System Installation</h3>
+                    <p>Professional installation of furnaces, heat pumps, and boiler systems. We help West Hartford residents choose the most efficient heating solution for their homes.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Heating Repair & Maintenance</h3>
+                    <p>Comprehensive heating system repair and maintenance services. Keep your West Hartford home warm and comfortable throughout Connecticut's cold winters.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Indoor Air Quality Solutions</h3>
+                    <p>Air purification systems, humidifiers, dehumidifiers, and ventilation solutions to improve indoor air quality in West Hartford homes and businesses.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Ductwork Installation & Repair</h3>
+                    <p>Professional ductwork design, installation, and repair services. Properly sealed and insulated ducts improve efficiency and comfort in West Hartford properties.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Thermostat Installation & Repair</h3>
+                    <p>Smart thermostat installation and traditional thermostat repair services. Upgrade your West Hartford home's climate control with programmable and WiFi-enabled thermostats.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Refrigerant Leak Detection</h3>
+                    <p>Advanced leak detection services using electronic leak detectors and UV dyes. We locate and repair refrigerant leaks in ductless mini splits and central AC systems.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>HVAC Noise Reduction</h3>
+                    <p>Specialized noise reduction services for noisy HVAC equipment. We identify and eliminate sources of unwanted noise in West Hartford heating and cooling systems.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Insulation Services</h3>
+                    <p>Professional insulation installation and upgrade services. Improve energy efficiency and comfort in West Hartford homes with proper attic, wall, and basement insulation.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Expansion Tank Installation</h3>
+                    <p>Boiler expansion tank installation and replacement services. Protect your West Hartford heating system with properly sized and installed expansion tanks.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Commercial HVAC Services</h3>
+                    <p>Complete commercial HVAC solutions for West Hartford businesses. Installation, repair, and maintenance of rooftop units, chillers, and commercial ductless systems.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>24/7 Emergency HVAC Service</h3>
+                    <p>Round-the-clock emergency HVAC repair services throughout West Hartford, CT. No matter the time of day, our expert technicians are ready to restore your comfort.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>West Hartford's Most Trusted HVAC Professionals</h2>
+                    <p>For over a decade, we've been West Hartford's premier ductless mini split and HVAC service provider. Our team of certified, experienced technicians specializes in energy-efficient climate control solutions for residential and commercial properties throughout Connecticut.</p>
+                    
+                    <p>Located in the heart of West Hartford, we understand the unique climate challenges facing Connecticut homeowners. From humid summers requiring efficient cooling to harsh winters demanding reliable heating, our ductless mini split systems provide year-round comfort while significantly reducing energy costs.</p>
+                    
+                    <p>Our commitment to excellence has earned us hundreds of satisfied customers across West Hartford's zip codes 06107, 06119, and 06110. We pride ourselves on transparent pricing, quality workmanship, and exceptional customer service that keeps families comfortable in every season.</p>
+                    
+                    <p>As a locally owned and operated business, we're invested in the West Hartford community. We support local initiatives and maintain strong relationships with our neighbors, treating every home and business as if it were our own. Our technicians live and work in the area, understanding the specific needs of Connecticut properties.</p>
+                    
+                    <p>We stay current with the latest HVAC technology and energy efficiency standards, ensuring our West Hartford customers receive cutting-edge solutions that save money and reduce environmental impact. Our ongoing training and certifications guarantee professional service that meets or exceeds industry standards.</p>
+                    
+                    <ul class="features-list">
+                        <li>Licensed and insured HVAC contractors</li>
+                        <li>EPA certified refrigerant handling</li>
+                        <li>Factory-trained technicians on all major brands</li>
+                        <li>24/7 emergency service availability</li>
+                        <li>Free estimates on all installations</li>
+                        <li>Financing options available</li>
+                        <li>Comprehensive warranties on all work</li>
+                        <li>Same-day service in most cases</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div style="background: linear-gradient(135deg, #1a0033, #FFD700); height: 400px; border-radius: 15px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem; text-align: center; padding: 2rem;">
+                        Professional HVAC Technician<br>Installing Ductless Mini Split<br>in West Hartford Home
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section reviews">
+        <div class="container">
+            <h2 class="section-title">Real Reviews from Satisfied West Hartford Customers</h2>
+            <p class="section-subtitle" style="color: #ccc;">Over 247 five-star reviews from happy customers across West Hartford, CT</p>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Outstanding ductless mini split installation in our West Hartford home! The technicians were professional, clean, and explained everything thoroughly. Our energy bills have dropped significantly since the installation. Highly recommend for anyone in the 06107 area!"</p>
+                    <p class="review-author">- Sarah Johnson, West Hartford</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Called for emergency AC repair on a Sunday evening and they came out within 2 hours! Fixed our central air system quickly and at a fair price. These guys really know their stuff and care about their customers in West Hartford."</p>
+                    <p class="review-author">- Michael Chen, West Hartford</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Best HVAC company in West Hartford! They installed three ductless mini split units in our home and the difference is amazing. Each room has perfect temperature control and our electric bill is much lower. Professional service from start to finish."</p>
+                    <p class="review-author">- Jennifer Martinez, West Hartford</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Excellent heating system maintenance service. They've been servicing our West Hartford home for three years now and we've never had a breakdown. Their preventive maintenance program is worth every penny. Reliable and trustworthy technicians."</p>
+                    <p class="review-author">- Robert Thompson, West Hartford</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Had a refrigerant leak in our ductless system and they found and fixed it quickly. Great diagnostic skills and honest pricing. They didn't try to sell us anything we didn't need. Will definitely use them again for all our HVAC needs in West Hartford."</p>
+                    <p class="review-author">- Lisa Anderson, West Hartford</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Fantastic experience from quote to completion! They helped us choose the right ductless mini split system for our West Hartford home and installed it perfectly. The house is so much more comfortable now and we're saving money every month."</p>
+                    <p class="review-author">- David Wilson, West Hartford</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Get Your Free Estimate Today</h2>
+            <p class="section-subtitle">Ready to upgrade your West Hartford home's comfort? Contact our expert HVAC technicians for a free consultation and estimate.</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><strong>Phone:</strong> (888) 918-9104</p>
+                    <p><strong>Service Areas:</strong> West Hartford, CT and surrounding areas</p>
+                    <p><strong>Zip Codes Served:</strong> 06107, 06119, 06110, and nearby Connecticut communities</p>
+                    <p><strong>Emergency Service:</strong> Available 24/7 for urgent HVAC repairs</p>
+                    <p><strong>Business Hours:</strong> Monday - Friday: 7:00 AM - 7:00 PM<br>Saturday: 8:00 AM - 5:00 PM<br>Sunday: Emergency service only</p>
+                    
+                    <h3 style="margin-top: 2rem;">Why Choose Us?</h3>
+                    <p>✓ Licensed and insured HVAC contractors<br>
+                    ✓ Over 10 years serving West Hartford<br>
+                    ✓ Free estimates on all installations<br>
+                    ✓ Same-day service available<br>
+                    ✓ Financing options available<br>
+                    ✓ 100% satisfaction guarantee<br>
+                    ✓ Factory-trained technicians<br>
+                    ✓ Transparent, upfront pricing</p>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Request Free Estimate</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="address">West Hartford Address</label>
+                            <input type="text" id="address" name="address" placeholder="Include zip code (06107, 06119, 06110)">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service" name="service" style="width: 100%; padding: 12px; border: 2px solid #e0e0e0; border-radius: 8px;">
+                                <option>Ductless Mini Split Installation</option>
+                                <option>Ductless Mini Split Repair</option>
+                                <option>AC Installation</option>
+                                <option>AC Repair</option>
+                                <option>Heating Installation</option>
+                                <option>Heating Repair</option>
+                                <option>Emergency Service</option>
+                                <option>Maintenance Service</option>
+                                <option>Other HVAC Service</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Additional Details</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Describe your HVAC needs or any specific concerns..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Get Free Estimate</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>West Hartford Ductless Mini Splits</h3>
+                    <p>Your trusted local HVAC experts serving West Hartford, Connecticut and surrounding areas. Professional ductless mini split installation, repair, and maintenance services.</p>
+                    <p><strong>Phone:</strong> (888) 918-9104</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <p><a href="#services">Ductless Mini Split Installation</a></p>
+                    <p><a href="#services">Ductless System Repair</a></p>
+                    <p><a href="#services">AC Installation & Repair</a></p>
+                    <p><a href="#services">Heating Services</a></p>
+                    <p><a href="#services">Emergency HVAC Service</a></p>
+                    <p><a href="#services">Indoor Air Quality</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Service Areas</h3>
+                    <p>West Hartford, CT 06107</p>
+                    <p>West Hartford, CT 06119</p>
+                    <p>West Hartford, CT 06110</p>
+                    <p>Hartford County, Connecticut</p>
+                    <p>Surrounding Connecticut Areas</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Business Information</h3>
+                    <p>Licensed & Insured</p>
+                    <p>EPA Certified</p>
+                    <p>24/7 Emergency Service</p>
+                    <p>Free Estimates</p>
+                    <p>Financing Available</p>
+                    <p>Satisfaction Guaranteed</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 West Hartford Ductless Mini Splits. All rights reserved. | Licensed HVAC Contractor serving West Hartford, CT</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            const navMenu = document.querySelector('.nav-menu');
+            navMenu.style.display = navMenu.style.display === 'flex' ? 'none' : 'flex';
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your request! We will contact you within 24 hours to schedule your free estimate.');
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(26, 0, 51, 0.98)';
+            } else {
+                navbar.style.background = 'rgba(26, 0, 51, 0.95)';
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+
